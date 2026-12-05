@@ -12,26 +12,26 @@
 Summary:	KiCad - is a GPL'd suite of programs for EDA
 Summary(pl.UTF-8):	KiCad - zestaw programów na licencji GPL zaliczany do kategorii EDA
 Name:		kicad
-Version:	10.0.6
+Version:	10.0.8
 Release:	1
 Epoch:		1
 License:	GPL v2+
 Group:		X11/Applications
 Source0:	https://gitlab.com/kicad/code/kicad/-/archive/%{version}/%{name}-%{version}.tar.bz2
-# Source0-md5:	e4384c57bd078613160fbe2a662893fd
+# Source0-md5:	46505cfc3b119b34fe5f2786ff73add4
 Source1:	https://gitlab.com/kicad/services/kicad-doc/-/archive/%{version}/%{name}-doc-%{version}.tar.bz2
-# Source1-md5:	672bb67b5714e4802fa215ac3bab0aa1
+# Source1-md5:	de26dc8583d5eb9509905ab72cc9b7ba
 Source3:	https://gitlab.com/kicad/libraries/kicad-symbols/-/archive/%{version}/%{name}-symbols-%{version}.tar.bz2
-# Source3-md5:	8bc2d351ae26bdb181f29ef6afd14c1d
+# Source3-md5:	4f565c9b7911c4bd421dbf5ee5b239e9
 Source4:	https://gitlab.com/kicad/libraries/kicad-footprints/-/archive/%{version}/%{name}-footprints-%{version}.tar.bz2
-# Source4-md5:	71a50e7b5ae2b130c99547da91c7265d
+# Source4-md5:	07370caaa614e7c63a57a12f076ef8fd
 Source5:	https://gitlab.com/kicad/libraries/kicad-packages3D/-/archive/%{version}/%{name}-packages3D-%{version}.tar.bz2
-# Source5-md5:	c742ab45edabcd37678f122187b0d9dd
+# Source5-md5:	376bedeaf074f6de0fd1ce037becbbc0
 Source6:	https://gitlab.com/kicad/libraries/kicad-templates/-/archive/%{version}/%{name}-templates-%{version}.tar.bz2
-# Source6-md5:	073f47ee9b9c24b3afe93d38efcefe56
+# Source6-md5:	eb8ad3bf106863ae31d4055a14924344
 URL:		http://www.kicad.org/
 BuildRequires:	GLM-devel >= 0.9.9.4
-BuildRequires:	OpenCASCADE-devel >= 7.5.0
+BuildRequires:	OpenCASCADE-devel >= 8.0
 BuildRequires:	OpenGL-GLU-devel
 BuildRequires:	OpenGL-devel
 BuildRequires:	boost-devel >= 1.71
